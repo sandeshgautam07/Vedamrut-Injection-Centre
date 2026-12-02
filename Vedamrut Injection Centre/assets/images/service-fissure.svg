@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Fissure Treatment Soothing Ayurvedic Care Illustration">
+  <defs>
+    <linearGradient id="bgFissure" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="50%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <filter id="fissureShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgFissure)"/>
+  <circle cx="155" cy="110" r="135" fill="#CCFBF1" opacity="0.45"/>
+  <circle cx="655" cy="390" r="145" fill="#BAE6FD" opacity="0.38"/>
+
+  <!-- Main Card -->
+  <rect x="135" y="78" width="530" height="344" rx="34" fill="#FFFFFF" filter="url(#fissureShadow)"/>
+  <rect x="155" y="98" width="490" height="304" rx="24" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Botanical Oil Dropper Bottle (Left) -->
+  <g transform="translate(215, 162)">
+    <ellipse cx="48" cy="194" rx="44" ry="8" fill="#0F172A" opacity="0.08"/>
+    <rect x="16" y="76" width="64" height="110" rx="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+    <rect x="22" y="108" width="52" height="72" rx="12" fill="#CCFBF1"/>
+    <path d="M48 122 C48 122, 62 140, 62 150 A14 14 0 0 1 34 150 C34 140, 48 122, 48 122 Z" fill="#0D9488"/>
+    <!-- Dropper Cap -->
+    <rect x="30" y="54" width="36" height="22" rx="5" fill="#0F766E"/>
+    <path d="M38 54 V26 C38 14, 58 14, 58 26 V54 Z" fill="#14B8A6"/>
+  </g>
+
+  <!-- Central Healing Shield & Leaf -->
+  <g transform="translate(345, 145)">
+    <path d="M60 8 L112 28 V86 C112 128, 86 158, 60 172 C34 158, 8 128, 8 86 V28 Z" fill="url(#shieldGrad)"/>
+    <path d="M60 22 L98 37 V84 C98 118, 78 142, 60 154 C42 142, 22 118, 22 84 V37 Z" fill="#FFFFFF" opacity="0.16"/>
+    <!-- Soothing Heart + Cross -->
+    <path d="M60 118 C60 118, 30 98, 30 74 A16 16 0 0 1 60 66 A16 16 0 0 1 90 74 C90 98, 60 118, 60 118 Z" fill="#FFFFFF"/>
+    <rect x="56" y="75" width="8" height="24" rx="3" fill="#0D9488"/>
+    <rect x="48" y="83" width="24" height="8" rx="3" fill="#0D9488"/>
+  </g>
+
+  <!-- Soothing Herbal Jar & Leaves (Right) -->
+  <g transform="translate(500, 218)">
+    <ellipse cx="52" cy="136" rx="52" ry="9" fill="#0F172A" opacity="0.08"/>
+    <!-- Leaves behind jar -->
+    <path d="M76 28 C96 2, 124 14, 108 42 C96 48, 82 40, 76 28 Z" fill="#10B981"/>
+    <path d="M64 20 C68 -10, 100 -4, 90 28 C78 32, 68 28, 64 20 Z" fill="#059669"/>
+    <!-- Jar -->
+    <rect x="10" y="54" width="84" height="76" rx="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="3"/>
+    <rect x="6" y="38" width="92" height="20" rx="8" fill="#0284C7"/>
+    <rect x="22" y="76" width="60" height="34" rx="8" fill="#E0F2FE"/>
+    <circle cx="52" cy="93" r="10" fill="#10B981"/>
+    <path d="M47 93 L51 97 L58 89" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
